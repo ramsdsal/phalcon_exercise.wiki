@@ -1,5 +1,5 @@
 # Video 4.4 Using Sessions    
-Ik had een probleem met de routing naar de root bestand, bijvoorbeeld [hostname]/index/function().
+Ik had een probleem met de routing naar de root bestand, bijvoorbeeld [hostname]/index/function().  
 Hij werkt niet. Om het te kunnen oplossen, moet u uw vhost aanpassen naar:    
 ```html
 <VirtualHost *:80>
