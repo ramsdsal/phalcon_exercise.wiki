@@ -7,25 +7,25 @@ $git checkout -b temp
 ```
 Reset to the commit to replace
 
-´´´git
+```git
 $git reset --hard <sha1>
-´´´
+```
 Amend the commit with the right message
 
-´´´git
+```git
 $git commit --amend -m "<right message>"
 Replace the old commit with the new one
-´´´
-´´´git
+```
+```git
 $git replace <old commit sha1> <new commit sha1>
-´´´
+```
 go back to the branch where you were
-´´´git
+```git
 $git checkout <branch>
-´´´
+```
 remove temp branch
-´´´git
+```git
 $git branch -D temp
-´´´
+```
 push
 done.
