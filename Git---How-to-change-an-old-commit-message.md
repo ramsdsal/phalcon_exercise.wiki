@@ -2,9 +2,9 @@
 
 In detail: Create a temporary work branch
 
-´´´git
+```git
 $git checkout -b temp
-´´´
+```
 Reset to the commit to replace
 
 ´´´git
