@@ -1,8 +1,8 @@
-Currently a git replace might do the trick.
+## Currently a git replace might do the trick.
 
 In detail: Create a temporary work branch
 
-´´´html
+´´´git
 $git checkout -b temp
 ´´´
 Reset to the commit to replace
