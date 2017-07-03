@@ -14,8 +14,9 @@ Amend the commit with the right message
 
 ```git
 $git commit --amend -m "<right message>"
-Replace the old commit with the new one
 ```
+Replace the old commit with the new one
+
 ```git
 $git replace <old commit sha1> <new commit sha1>
 ```
